@@ -1,0 +1,6 @@
+{
+  "typescript.tsdk": "node_modules/typescript/lib",
+  "eslint.enable": true,
+  "prettier.disableLanguages": [],
+}
+# History update 2026-03-16 13:00:00 0
