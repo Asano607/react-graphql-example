@@ -147,3 +147,5 @@ export const AddReviewButton: React.FC<Props> = ({ restaurantId }) => {
 # History update 2026-03-17 11:00:00 1
 
 # History update 2026-03-20 16:00:00 0
+
+# History update 2026-05-19 09:00:00 0
